@@ -1,0 +1,22 @@
+# Game ISO and large proprietary binaries
+ST_Birth_of_the_Federation_ISO/
+
+# Large binary/audio files if any end up in tree
+*.mdf
+*.mds
+*.iso
+*.snd
+*.wav
+*.BMP
+
+# Build artifacts
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
