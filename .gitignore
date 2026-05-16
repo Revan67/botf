@@ -1,5 +1,6 @@
-# Game ISO and large proprietary binaries
+# Proprietary game files — do not commit
 ST_Birth_of_the_Federation_ISO/
+decompile/
 
 # Large binary/audio files if any end up in tree
 *.mdf
